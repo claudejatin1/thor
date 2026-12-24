@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Thunderwake"><meta name="theme-color" content="#0a1018">
+<title>Thunderwake: Saga of the Thunderer</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud" class="hide">
+  <div id="vit"><div id="wicon"></div><div class="bars"><div class="bar hp"><i></i><b></b><span></span></div><div class="bar en"><b></b></div><div class="bar god"><b></b></div><div id="wname"></div></div></div>
+  <div id="objt"><p></p><small></small><div class="bar ward"><b></b></div></div>
+  <div id="boss"><p></p><small></small><div class="bar"><i></i><b></b><u></u><u></u></div></div>
+  <div id="corner"><canvas id="mini" width="220" height="220"></canvas><div id="loc"></div><div id="cbtn"><button data-ui="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button data-ui="map" aria-label="Realm map"><svg viewBox="0 0 24 24"><path d="M12 2 20 7v10l-8 5-8-5V7zm0 3.2L7 8.4v7.2l5 3.2 5-3.2V8.400z"/><circle cx="12" cy="12" r="2.200"/></svg></button></div></div>
+  <div id="cross"></div><div id="lock"></div><div id="combo"><b></b><small>hits</small></div><div id="edge"></div><div id="nums"></div><div id="way"><i></i><span></span></div>
+  <div id="keys"></div>
+</div>
+<div id="touch" class="hide"><div id="stick"><i></i><div id="nub"></div></div><div id="acts"></div></div>
+<div id="toast"></div><div id="say"><b></b><span></span></div><div id="banner"><h2></h2><p></p></div>
+<div id="cut"><i></i><i></i><div class="ln"><b></b><p></p><small></small></div><button data-ui="skip">Skip</button></div>
+<div id="fade"></div>
+<main id="menu" class="hide"></main>
+<section id="panel" class="hide"><header><h2></h2><button data-ui="back" aria-label="Close">Close</button></header><div class="scroll" id="pbody"></div></section>
+<div id="rot"><svg viewBox="0 0 48 48"><rect x="15" y="6" width="18" height="34" rx="3"/><path d="M6 30a19 19 0 0 0 11 13M6 30l-2 6M6 30l6 2"/></svg><p>Turn your phone sideways for a wider view.</p><button data-ui="rotok">Keep portrait</button></div>
+<div id="load"><div><h1>Thunderwake</h1><p id="ltxt">Waking the storm</p><div class="bar"><b id="lbar"></b></div></div></div>
+<script>/*JS*/</script>
+</body>
+</html>
