@@ -189,8 +189,8 @@ export class Rig {
     this.T = {}; this.cur = {}; for (const n of BN) { this.T[n] = [0, 0, 0]; this.cur[n] = [0, 0, 0]; }
     this.clip = null; this.ct = 0; this.cs = 1; this.phase = rand(TAU); this.y = 0; this.rx = 0; this.ty = 0; this.trx = 0; this.trz = 0; this.rz = 0; this.spin = 0; this.sway = 0; this.t = rand(10); this.swayV = 0;
   }
-  play(n, speed = 1, force = true) { if (!force && this.clip) return; this.clip = CLIPS[n]; this.ct = 0; this.cs = speed; this.spin = 0; }
-  stop() { this.clip = null; }
+  play(n, speed = 1, force = true) { if (!force && this.clip) return; this.clip = CLIPS[n]; this.ct = 0; this.cs = speed; this.spin = 0; this.pn = (this.pn || 0) + 1; this.pc = [n, speed]; }
+  stop() { if (this.clip) { this.pn++; this.pc = null; } this.clip = null; } // pn and pc let battles mirror the clip on other phones
   get playing() { return this.clip?.name; }
   get progress() { return this.clip ? this.ct / this.clip.d : 1; }
   /** mode: ground | air | hover | fly.  v: horizontal speed.  k: 0..1 intensity such as boost or lean */

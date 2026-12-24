@@ -36,6 +36,7 @@ export function fbm(x, y, o = 4) { let a = .5, s = 0, n = 0; for (let i = 0; i <
 const KEY = 'thunderwake.v1';
 const DEFAULT_SAVE = {
   runes: 0, missions: [], shards: [], armor: 'wayfarer', armors: ['wayfarer'], axe: false,
+  pvp: null,
   up: { might: 0, storm: 0, wings: 0, vigor: 0 },
   set: { quality: 'auto', master: .8, music: .6, sfx: .85, sens: 1, invert: false, assist: true, follow: true, shake: true, saver: false, btn: 1, haptics: true, lefty: false },
 };
@@ -48,6 +49,7 @@ export function loadSave() {
   } catch (e) { /* private mode or blocked storage: play without saving */ }
 }
 export function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) { /* ignore */ } }
+export const blessings = () => (G.pvp ? DEFAULT_SAVE.up : save.up), hasAxe = () => save.axe || !!G.pvp; // battles between players are fought on equal terms
 export function resetSave() { const s = save.set; save = clone(DEFAULT_SAVE); save.set = s; persist(); }
 
 /* ---------- device + quality ---------- */
