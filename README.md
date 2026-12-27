@@ -4,6 +4,12 @@ An original 3D action game drawn from public-domain Norse myth. It runs on phone
 
 `index.html` is the whole game in one file. Open it in a browser, or host it anywhere static. Single player makes no network requests.
 
+## Install it
+
+On the [live page](https://claudejatin1.github.io/thor/), choose **Install app** or **Add to Home screen** in the browser menu. On an iPhone use Share, then *Add to Home Screen*. The game gets its own icon, opens full screen and works offline. Battle on Wi-Fi still needs a connection.
+
+`manifest.webmanifest`, `icons/` and `sw.js` make this work. `sw.js` fetches new files whenever there is a connection, so it needs no change when the game is updated.
+
 ## Battle on Wi-Fi
 
 Up to 6 people fight each other, each on their own device. One creates a room, the others scan its QR code or type the 5-character code.

@@ -6,6 +6,13 @@
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Thunderwake"><meta name="theme-color" content="#0a1018">
 <title>Thunderwake: Saga of the Thunderer</title>
 <meta name="claude:search" content="Thunderwake is a playable 3D action game drawn from Norse myth. You fly, throw a returning hammer, call lightning and fight seven bosses across six floating realms in ten missions or an open world, or battle up to five friends on the same Wi-Fi. It works with thumb controls on phones and tablets, and with keyboard and mouse on a computer.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<script>
+// Lets the browser install the game and play it offline (sw.js). A double-clicked file has no web address, so it skips this.
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+</script>
 <style>/*CSS*/</style>
 </head>
 <body>
